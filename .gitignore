@@ -1,0 +1,11 @@
+.venv/
+data/
+runs/
+mlflow.db
+mlruns/
+__pycache__/
+*.pt
+!app/best.pt
+app/annotations.json
+resultats_2_9.json
+document_explicatif.md
