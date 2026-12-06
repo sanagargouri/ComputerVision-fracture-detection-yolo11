@@ -32,6 +32,7 @@ Aucun patient n'apparaît dans deux groupes (vérifié).
   ![Courbes d'entraînement](docs/results.png)
 
 ## Résultats sur le test (2 949 images jamais vues)
+![Vraies boîtes et prédictions sur un lot d'images du test](docs/comparaison_test.png)
 
 | Précision | Rappel | mAP50 | mAP50-95 |
 |---|---|---|---|
