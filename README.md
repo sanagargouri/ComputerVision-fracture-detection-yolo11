@@ -66,6 +66,8 @@ Le F1 est quasi constant entre 0,25 et 0,40 ; l'interface utilise **0,30** par d
 - 32 % (96) : fracture non vue (IoU < 0,3).
 
 Presque la moitié des erreurs vient donc du seuil de confiance et du cadrage plutôt que d'une fracture invisible pour le modèle.
+![Vraies boîtes annotées par les spécialistes](docs/val_batch0_labels.jpg)
+![Boîtes prédites par le modèle](docs/val_batch0_pred.jpg)
 
 ## Interface
 
