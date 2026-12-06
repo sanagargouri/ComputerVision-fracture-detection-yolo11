@@ -29,6 +29,8 @@ Aucun patient n'apparaît dans deux groupes (vérifié).
 - Matériel : GPU portable RTX 3050 (6 Go), environ 1 h 35 d'entraînement.
 - Le test n'est jamais utilisé pendant l'entraînement. Le suivi des runs est enregistré avec MLflow.
 
+  ![Courbes d'entraînement](docs/results.png)
+
 ## Résultats sur le test (2 949 images jamais vues)
 
 | Précision | Rappel | mAP50 | mAP50-95 |
@@ -36,6 +38,9 @@ Aucun patient n'apparaît dans deux groupes (vérifié).
 | 0,915 | 0,852 | 0,921 | 0,539 |
 
 Les scores de validation étaient proches (0,898 / 0,848 / 0,916 / 0,543).
+
+![Courbe précision-rappel sur le test](docs/BoxPR_curve.png)
+![Courbe F1 selon le seuil de confiance](docs/BoxF1_curve.png)
 
 ### Effet du seuil de confiance
 
