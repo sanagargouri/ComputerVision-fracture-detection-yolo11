@@ -43,8 +43,12 @@ Les scores de validation étaient proches (0,898 / 0,848 / 0,916 / 0,543).
 
 ![Courbe précision-rappel sur le test](docs/BoxPR_curve.png)
 ![Courbe F1 selon le seuil de confiance](docs/BoxF1_curve.png)
-Sur un lot d'images du test, les boîtes des spécialistes (premier visuel) et celles du modèle avec leur confiance (second visuel).
+
+
+Sur un lot d'images du test, les boîtes des spécialistes (premier visuel) 
 ![Vraies boîtes annotées par les spécialistes](docs/val_batch0_labels.jpg)
+
+et celles du modèle avec leur confiance (second visuel).
 ![Boîtes prédites par le modèle](docs/val_batch0_pred.jpg)
 ### Effet du seuil de confiance
 
