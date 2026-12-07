@@ -9,7 +9,9 @@ Projet personnel d'apprentissage : entraîner un détecteur d'objets (YOLO11n) �
 - Jeu de données : **GRAZPEDWRI-DX** (radiographies pédiatriques du poignet, annotées au format YOLO).
 - 20 327 images, 6 091 patients.
 - Une seule classe conservée pour l'entraînement : `fracture`. Les autres classes (lettre L/R, métal, signes indirects, classes très rares) sont retirées des annotations.
-- Citation et licence : *à compléter avec les informations de la page officielle du jeu de données.* Le jeu de données n'est pas redistribué dans ce dépôt.
+- Source : Nagy E., Janisch M., Hržić F., Sorantin E., Tschauner S. (2022). *A pediatric wrist trauma X-ray dataset (GRAZPEDWRI-DX) for machine learning.* Scientific Data 9, 222. https://doi.org/10.1038/s41597-022-01328-z
+- Données : https://doi.org/10.6084/m9.figshare.14825193 (licence CC BY 4.0).
+- Le jeu de données complet n'est pas redistribué dans ce dépôt. Quelques radiographies sont reproduites à titre d'illustration, avec des boîtes ajoutées pour le projet.
 
 ### Découpage par patient
 
@@ -48,7 +50,11 @@ Les scores de validation étaient proches (0,898 / 0,848 / 0,916 / 0,543).
 Sur un lot d'images du test, les boîtes des spécialistes (premier visuel) 
 ![Vraies boîtes annotées par les spécialistes](docs/val_batch0_labels.jpg)
 
-et celles du modèle avec leur confiance (second visuel).
+et celles du modèle avec leur confiance (second visuel). 
+
+rq : ces annotations ont ete faites par le modele entrainé pas YOLO pas des annotations des specialistes !!!!
+
+
 ![Boîtes prédites par le modèle](docs/val_batch0_pred.jpg)
 ### Effet du seuil de confiance
 
