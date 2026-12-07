@@ -30,6 +30,7 @@ Aucun patient n'apparaît dans deux groupes (vérifié).
 - Le test n'est jamais utilisé pendant l'entraînement. Le suivi des runs est enregistré avec MLflow.
 
   ![Courbes d'entraînement](docs/results.png)
+  
 
 ## Résultats sur le test (2 949 images jamais vues)
 ![Vraies boîtes et prédictions sur un lot d'images du test](docs/comparaison_test.png)
@@ -42,7 +43,9 @@ Les scores de validation étaient proches (0,898 / 0,848 / 0,916 / 0,543).
 
 ![Courbe précision-rappel sur le test](docs/BoxPR_curve.png)
 ![Courbe F1 selon le seuil de confiance](docs/BoxF1_curve.png)
-
+Sur un lot d'images du test, les boîtes des spécialistes (premier visuel) et celles du modèle avec leur confiance (second visuel).
+![Vraies boîtes annotées par les spécialistes](docs/val_batch0_labels.jpg)
+![Boîtes prédites par le modèle](docs/val_batch0_pred.jpg)
 ### Effet du seuil de confiance
 
 Le seuil de confiance règle le compromis entre fausses boîtes et fractures ratées (comptage réalisé sur le test, une boîte est juste si IoU ≥ 0,5) :
@@ -66,8 +69,7 @@ Le F1 est quasi constant entre 0,25 et 0,40 ; l'interface utilise **0,30** par d
 - 32 % (96) : fracture non vue (IoU < 0,3).
 
 Presque la moitié des erreurs vient donc du seuil de confiance et du cadrage plutôt que d'une fracture invisible pour le modèle.
-![Vraies boîtes annotées par les spécialistes](docs/val_batch0_labels.jpg)
-![Boîtes prédites par le modèle](docs/val_batch0_pred.jpg)
+
 
 ## Interface
 
